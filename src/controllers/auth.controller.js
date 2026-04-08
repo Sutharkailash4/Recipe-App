@@ -157,8 +157,7 @@ const authLoginController = async (req, res) => {
 
 const getMeController = async (req, res) => {
     try {
-        res.send("ok");
-        console.log(req.user);
+
     } catch (error) {
         res.status(400).json({
             message: "Something Went Wrong",
